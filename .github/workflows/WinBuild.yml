@@ -1,0 +1,28 @@
+name: Windows Build
+
+on:
+    push:
+        branches: [ "main" ]
+    pull_request:
+        branches: [ "main" ]
+
+jobs:
+    build:
+        runs-on: windows-latest
+
+        steps:
+
+        - name: Checkout
+          uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+
+        - name: Setup NuGet
+          uses: Nuget/setup-nuget@fd55a6f3b34392fa83fde1454582407d8c714123
+
+        - name: Restore NuGet Packages ( if any )
+          run: nuget restore "VertigoPSX.sln"
+
+        - name: Configure MSBuild
+          uses: microsoft/setup-msbuild@30375c66a4eea26614e0d39710365f22f8b0af57
+
+        - name: Compile ( Release & x86 )
+          run: msbuild "VertigoPSX" /p:Configuration=Release /p:Platform=x86
