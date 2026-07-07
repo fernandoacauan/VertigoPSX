@@ -79,4 +79,3 @@ template< class T > void CBus::Write( const uint32_t address, const T value )
 
     if ( physicalAddress >= IO_BASE && physicalAddress < (IO_BASE + IO_SIZE) ) { /* implementar dps os perifericos */ return; }
 }
-

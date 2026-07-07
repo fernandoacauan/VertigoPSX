@@ -48,7 +48,6 @@ typedef struct registers_s
     uint32_t                    low;
 } registers_t;
 
-
 typedef void                    ( *InstructionTable )( CR3000A * );
 
 

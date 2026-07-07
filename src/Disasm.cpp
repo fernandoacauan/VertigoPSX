@@ -124,5 +124,4 @@ void SysPrintf( const uint32_t pc, const uint32_t opcode )
 
 		default: printf( "unknown opcode 0x%02X\n", (opcode >> 26) & 0x3F );		   break;
 	}
-
 }
