@@ -24,7 +24,7 @@ static constexpr size_t BIOS_START          = 0x1fc00000;
 static constexpr size_t BIOS_END            = ( BIOS_START + BIOS_SIZE - 1 );
 
 
-static uint32_t s_regionMask[ 8 ] = {
+static constexpr uint32_t s_regionMask[ 8 ] = {
     0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, // KUSEG
     0x7FFFFFFF,                                     // KSEG0
     0x1FFFFFFF,                                     // KSEG1
