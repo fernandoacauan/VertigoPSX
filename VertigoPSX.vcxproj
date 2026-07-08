@@ -149,6 +149,7 @@
     <ClCompile Include="src\Bus.cpp" />
     <ClCompile Include="src\Disasm.cpp" />
     <ClCompile Include="src\Instructions.cpp" />
+    <ClCompile Include="src\Interrupt.cpp" />
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\R3000A.cpp" />
   </ItemGroup>
@@ -157,6 +158,7 @@
     <ClInclude Include="inc\Bus.h" />
     <ClInclude Include="inc\Disasm.h" />
     <ClInclude Include="inc\Instructions.h" />
+    <ClInclude Include="inc\Interrupt.h" />
     <ClInclude Include="inc\R3000A.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
